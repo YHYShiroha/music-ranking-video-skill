@@ -1,0 +1,99 @@
+{
+  "video_title": "My 2026 Music TOP 50",
+  "brand_name": "YHYShiroha的年度歌单",
+  "intro_eyebrow": "QQ MUSIC PERSONAL ANNUAL AWARDS · 2026",
+  "intro_subtitle": "2026 TOP 50 原曲高潮全收录  ·  第 50 名 ⟶ 第 1 名 逐级加码揭晓",
+  "order": "desc",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "fft_bins": 48,
+  "output_filename": "music_ranking_video.mp4",
+  "tiers": [
+    { "id": "no1",      "max_rank": 1,  "dwell": 36.0, "label": "ANNUAL GRAND CHAMPION · 年度冠军", "vert_suffix": "至高之冠" },
+    { "id": "top3",     "max_rank": 3,  "dwell": 27.0, "label": "TOP 3 PODIUM · 荣耀三甲", "vert_suffix": "荣耀三甲" },
+    { "id": "top5",     "max_rank": 5,  "dwell": 17.0, "label": "TOP 5 HALL OF FAME · 殿堂五强", "vert_suffix": "殿堂五强" },
+    { "id": "top10",    "max_rank": 10, "dwell": 12.5, "label": "TOP 10 ELITE SELECTION · 年度十佳", "vert_suffix": "年度十佳" },
+    { "id": "standard", "max_rank": 999,"dwell": 10.5, "label": "PERSONAL CHART · 上榜精选", "vert_suffix": "" }
+  ],
+  "bumpers": {
+    "unified_bgm_rank": 47,
+    "intro": { "dur": 5.5, "bgm_start": 2.0,  "rms": 0.165, "title": "YHYShiroha的年度歌单", "subtitle": "2026 TOP 50 · #50 → #1" },
+    "top10": { "dur": 2.4, "bgm_start": 22.0, "rms": 0.172, "title": "TOP 10", "subtitle": "YHYShiroha的年度十佳 · 进入核心殿堂" },
+    "top5":  { "dur": 2.8, "bgm_start": 44.0, "rms": 0.178, "title": "TOP 5",  "subtitle": "殿堂五强 · 专属剧情动画与高光盛典" },
+    "top3":  { "dur": 3.4, "bgm_start": 62.0, "rms": 0.184, "title": "TOP 3",  "subtitle": "荣耀三甲 · 终极悬念揭晓" },
+    "no1":   { "dur": 4.8, "bgm_start": 81.0, "rms": 0.195, "title": "NO. 1",  "subtitle": "年度冠军单曲 · GRAND FINALE" },
+    "outro": { "dur": 6.5, "bgm_start": 134.0,"rms": 0.160, "title": "YHYShiroha的年度歌单 · TOP 10 荣耀殿堂", "subtitle": "THANK YOU FOR LISTENING" }
+  },
+  "top_stories": {
+    "5": {
+      "intro_dur": 7.0,
+      "post_dur": 10.0,
+      "cd_entrance": "drop_slam",
+      "story_preset": "starry_stairs",
+      "tagline": "仰望梦的脚步 · 樱风与星阶",
+      "quotes": [
+        { "text": "「示例背景导语：第一段故事浮层文字」", "sub": "—— 作品或专辑背景说明", "pos": "top_left", "t0": 0.06, "t1": 0.56 },
+        { "text": "「示例背景导语：第二段旋律意象文字」", "sub": "作曲与编曲赏析", "pos": "bottom_right", "t0": 0.46, "t1": 0.95 }
+      ]
+    },
+    "4": {
+      "intro_dur": 7.0,
+      "post_dur": 10.0,
+      "cd_entrance": "drop_slam",
+      "story_preset": "midnight_gallery",
+      "tagline": "仲夏夜的美术馆 · 萤火与鎏金画框",
+      "quotes": [
+        { "text": "「示例背景导语：画布与时间」", "sub": "—— 作品原声大碟", "pos": "upper_left", "t0": 0.06, "t1": 0.56 },
+        { "text": "「示例背景导语：萤火与笔触」", "sub": "经典展馆主题曲", "pos": "upper_right", "t0": 0.46, "t1": 0.95 }
+      ]
+    },
+    "3": {
+      "intro_dur": 12.0,
+      "post_dur": 15.0,
+      "cd_entrance": "holo_flip_3d",
+      "story_preset": "moonlit_voyage",
+      "chorus_drop_sec": 245.0,
+      "tagline": "在纳吉尔法的船上 · 皓月星海启航",
+      "quotes": [
+        { "text": "「第一幕名台词或背景故事」", "sub": "中文译文与出处", "pos": "upper_left", "t0": 0.05, "t1": 0.36 },
+        { "text": "「第二幕名台词或核心意象」", "sub": "中文译文", "pos": "upper_right", "t0": 0.34, "t1": 0.66 },
+        { "text": "「第三幕终章点题名句！」", "sub": "终章颂歌", "pos": "upper_center", "t0": 0.64, "t1": 0.96 }
+      ]
+    },
+    "2": {
+      "intro_dur": 12.0,
+      "post_dur": 15.0,
+      "cd_entrance": "holo_flip_3d",
+      "story_preset": "starry_cypress",
+      "chorus_drop_sec": 216.5,
+      "tagline": "星夜丝柏的花束 · 樱雪流光",
+      "quotes": [
+        { "text": "「第一幕典故或名言」", "sub": "—— 出处说明", "pos": "upper_right", "t0": 0.05, "t1": 0.36 },
+        { "text": "「第二幕剧情高光对话！」", "sub": "—— 角色名", "pos": "bottom_right", "t0": 0.34, "t1": 0.66 },
+        { "text": "「第三幕点题歌词或诗句——」", "sub": "中文诗意译文", "pos": "bottom_center", "t0": 0.64, "t1": 0.96 }
+      ]
+    },
+    "1": {
+      "intro_dur": 16.0,
+      "post_dur": 20.0,
+      "cd_entrance": "golden_curtain_crown",
+      "story_preset": "rain_smoke_bubbles",
+      "chorus_drop_sec": 109.0,
+      "tagline": "年度冠军单曲 · 终极高潮盛典",
+      "quotes": [
+        { "text": "「第一幕：雨夜开场歌词」", "sub": "中文译文", "pos": "top_left", "t0": 0.04, "t1": 0.28 },
+        { "text": "「第二幕：星夜邀约歌词」", "sub": "中文译文", "pos": "bottom_right", "t0": 0.26, "t1": 0.52 },
+        { "text": "「第三幕：核心隐喻点题歌词」", "sub": "中文译文", "pos": "top_right", "t0": 0.50, "t1": 0.76 },
+        { "text": "年度最爱冠军单曲寄语", "sub": "副标题说明", "pos": "bottom_center", "t0": 0.74, "t1": 0.97 }
+      ]
+    }
+  },
+  "stats_pages": [
+    { "kind": "stats_vocalists", "chart_key": "vocalists", "title": "年度歌手榜 · VOCALISTS", "subtitle": "仅统计人声曲目 · 不计入纯音乐", "champion_badge": "NO.1 MOST FEATURED VOCALIST", "dur": 10.5 },
+    { "kind": "stats_composers", "chart_key": "composers", "title": "年度作曲榜 · COMPOSERS", "subtitle": "全榜曲目作曲署名统计", "champion_badge": "NO.1 MOST FEATURED COMPOSER", "dur": 10.5 },
+    { "kind": "stats_arrangers", "chart_key": "arrangers", "title": "年度编曲榜 · ARRANGERS", "subtitle": "全榜曲目编曲署名统计", "champion_badge": "NO.1 MOST FEATURED ARRANGER", "dur": 10.5 },
+    { "kind": "stats_lyricists", "chart_key": "lyricists", "title": "年度作词榜 · LYRICISTS", "subtitle": "仅统计人声曲目作词署名 · 不计入纯音乐", "champion_badge": "NO.1 MOST FEATURED LYRICIST", "dur": 10.5 },
+    { "kind": "stats_albums",    "chart_key": "albums",    "title": "年度专辑榜 · ALBUMS",    "subtitle": "全榜曲目所属专辑收录数排行", "champion_badge": "NO.1 MOST FEATURED ALBUM", "dur": 10.5 }
+  ]
+}

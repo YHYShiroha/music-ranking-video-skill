@@ -1,0 +1,20 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+
+# Python & Node artifacts
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+
+# Rendered media outputs
+*.mp4
+*.wav
+*.bin
+*.m4a
+*.mp3
+previews/
+chunks/
